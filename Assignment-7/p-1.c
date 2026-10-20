@@ -8,21 +8,21 @@ A teacher stores the marks of 10 students in an array.Write a C program to:
 */
 
 int main() {
-    int student[10], total = 0, avg_count = 0;
+    int marks[10], total = 0, avg_count = 0;
 
     printf("Please input the marks of the students: ");
     for (int i = 0; i < 10; i++) {
-        scanf("%d", &student[i]);
+        scanf("%d", &marks[i]);
     }
 
     for (int j = 0; j < 10; j++) {
-        total += student[j];
+        total += marks[j];
     }
 
     float average = (float)total / 10;
 
     for (int k = 0; k < 10; k++) {
-        if (student[k] > average) {
+        if (marks[k] > average) {
             avg_count++;
         }
     }

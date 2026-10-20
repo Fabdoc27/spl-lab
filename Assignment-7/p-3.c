@@ -22,7 +22,7 @@ int main() {
     }
 
     if (found == 1) {
-        printf("The book you are looking for found is at position %d", pos);
+        printf("The book you are looking for is at position %d", pos);
     } else {
         printf("The book you are looking for is not found");
     }
