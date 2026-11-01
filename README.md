@@ -7,3 +7,4 @@
 - [x] Assignment 5 (Due Sep 15, 2026 @ 11:59)
 - [x] Assignment 6 (Due Sep 22, 2026 @ 11:59)
 - [x] Assignment 7 (Due Oct 26, 2026 @ 11:59)
+- [x] Assignment 8 (Due Nov 2, 2026 @ 11:59)
